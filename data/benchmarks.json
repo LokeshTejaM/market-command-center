@@ -47,8 +47,8 @@
       "ticker": "^VIX",
       "name": "VIX",
       "category": "volatility",
-      "price": 19.889999389648438,
-      "day_change_pct": 3.271023641120574
+      "price": 21.75,
+      "day_change_pct": 18.33515230200282
     },
     {
       "ticker": "^VIX3M",

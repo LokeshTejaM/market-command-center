@@ -8,11 +8,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "CHTR",
           "GOOGL",
-          "VZ",
-          "ECHO",
           "NWS",
-          "LYV"
+          "SKYD",
+          "ECHO"
         ]
       },
       {
@@ -21,11 +21,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ULTA",
-          "AMZN",
-          "SBUX",
-          "GM",
-          "LOW"
+          "ORLY",
+          "NVR",
+          "RCL",
+          "YUM",
+          "EXPE"
         ]
       },
       {
@@ -34,11 +34,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "DLTR",
-          "ADM",
-          "CASY",
-          "TSN",
-          "DG"
+          "SYY",
+          "MNST",
+          "PEP",
+          "VYLR",
+          "STZ"
         ]
       },
       {
@@ -47,11 +47,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EQT",
           "WMB",
-          "TRGP",
-          "XOM",
-          "TPL"
+          "FANG",
+          "MPC",
+          "BKR",
+          "EQT"
         ]
       },
       {
@@ -60,11 +60,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "SYF",
-          "TFC",
-          "SPGI",
-          "BNY",
-          "HBAN"
+          "PYPL",
+          "GPN",
+          "HBAN",
+          "GS",
+          "V"
         ]
       },
       {
@@ -74,10 +74,10 @@
         "n_constituents": 0,
         "top_5": [
           "MCK",
-          "MRNA",
-          "PFE",
-          "LH",
-          "HSIC"
+          "CVS",
+          "CI",
+          "HUM",
+          "VRTX"
         ]
       },
       {
@@ -86,11 +86,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CMI",
-          "WAB",
-          "UAL",
-          "IEX",
-          "WM"
+          "ADP",
+          "WM",
+          "LUV",
+          "UPS",
+          "WAB"
         ]
       },
       {
@@ -99,11 +99,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ORCL",
-          "FICO",
-          "TER",
-          "TXN",
-          "WDAY"
+          "SWKS",
+          "SNPS",
+          "PANW",
+          "CRM",
+          "ADI"
         ]
       },
       {
@@ -112,11 +112,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "LYB",
           "STLD",
-          "IP",
-          "PPG",
-          "BALL",
-          "NEM"
+          "ALB",
+          "MLM",
+          "IFF"
         ]
       },
       {
@@ -125,11 +125,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CCI",
-          "REG",
-          "KIM",
-          "WELL",
-          "O"
+          "EQIX",
+          "UDR",
+          "PSA",
+          "WY",
+          "SPG"
         ]
       },
       {
@@ -138,11 +138,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EVRG",
-          "PCG",
-          "AES",
-          "NI",
-          "PEG"
+          "ETR",
+          "PEG",
+          "XEL",
+          "EXC",
+          "AES"
         ]
       }
     ],
@@ -153,11 +153,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "CHTR",
           "GOOGL",
-          "VZ",
-          "ECHO",
           "NWS",
-          "LYV"
+          "SKYD",
+          "ECHO"
         ]
       },
       {
@@ -166,11 +166,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ULTA",
-          "AMZN",
-          "SBUX",
-          "GM",
-          "LOW"
+          "ORLY",
+          "NVR",
+          "RCL",
+          "YUM",
+          "EXPE"
         ]
       },
       {
@@ -179,11 +179,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "DLTR",
-          "ADM",
-          "CASY",
-          "TSN",
-          "DG"
+          "SYY",
+          "MNST",
+          "PEP",
+          "VYLR",
+          "STZ"
         ]
       },
       {
@@ -192,11 +192,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EQT",
           "WMB",
-          "TRGP",
-          "XOM",
-          "TPL"
+          "FANG",
+          "MPC",
+          "BKR",
+          "EQT"
         ]
       },
       {
@@ -205,11 +205,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "SYF",
-          "TFC",
-          "SPGI",
-          "BNY",
-          "HBAN"
+          "PYPL",
+          "GPN",
+          "HBAN",
+          "GS",
+          "V"
         ]
       },
       {
@@ -219,10 +219,10 @@
         "n_constituents": 0,
         "top_5": [
           "MCK",
-          "MRNA",
-          "PFE",
-          "LH",
-          "HSIC"
+          "CVS",
+          "CI",
+          "HUM",
+          "VRTX"
         ]
       },
       {
@@ -231,11 +231,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CMI",
-          "WAB",
-          "UAL",
-          "IEX",
-          "WM"
+          "ADP",
+          "WM",
+          "LUV",
+          "UPS",
+          "WAB"
         ]
       },
       {
@@ -244,11 +244,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ORCL",
-          "FICO",
-          "TER",
-          "TXN",
-          "WDAY"
+          "SWKS",
+          "SNPS",
+          "PANW",
+          "CRM",
+          "ADI"
         ]
       },
       {
@@ -257,11 +257,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "LYB",
           "STLD",
-          "IP",
-          "PPG",
-          "BALL",
-          "NEM"
+          "ALB",
+          "MLM",
+          "IFF"
         ]
       },
       {
@@ -270,11 +270,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CCI",
-          "REG",
-          "KIM",
-          "WELL",
-          "O"
+          "EQIX",
+          "UDR",
+          "PSA",
+          "WY",
+          "SPG"
         ]
       },
       {
@@ -283,11 +283,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EVRG",
-          "PCG",
-          "AES",
-          "NI",
-          "PEG"
+          "ETR",
+          "PEG",
+          "XEL",
+          "EXC",
+          "AES"
         ]
       }
     ],
@@ -298,11 +298,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "CHTR",
           "GOOGL",
-          "VZ",
-          "ECHO",
           "NWS",
-          "LYV"
+          "SKYD",
+          "ECHO"
         ]
       },
       {
@@ -311,11 +311,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ULTA",
-          "AMZN",
-          "SBUX",
-          "GM",
-          "LOW"
+          "ORLY",
+          "NVR",
+          "RCL",
+          "YUM",
+          "EXPE"
         ]
       },
       {
@@ -324,11 +324,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "DLTR",
-          "ADM",
-          "CASY",
-          "TSN",
-          "DG"
+          "SYY",
+          "MNST",
+          "PEP",
+          "VYLR",
+          "STZ"
         ]
       },
       {
@@ -337,11 +337,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EQT",
           "WMB",
-          "TRGP",
-          "XOM",
-          "TPL"
+          "FANG",
+          "MPC",
+          "BKR",
+          "EQT"
         ]
       },
       {
@@ -350,11 +350,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "SYF",
-          "TFC",
-          "SPGI",
-          "BNY",
-          "HBAN"
+          "PYPL",
+          "GPN",
+          "HBAN",
+          "GS",
+          "V"
         ]
       },
       {
@@ -364,10 +364,10 @@
         "n_constituents": 0,
         "top_5": [
           "MCK",
-          "MRNA",
-          "PFE",
-          "LH",
-          "HSIC"
+          "CVS",
+          "CI",
+          "HUM",
+          "VRTX"
         ]
       },
       {
@@ -376,11 +376,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CMI",
-          "WAB",
-          "UAL",
-          "IEX",
-          "WM"
+          "ADP",
+          "WM",
+          "LUV",
+          "UPS",
+          "WAB"
         ]
       },
       {
@@ -389,11 +389,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ORCL",
-          "FICO",
-          "TER",
-          "TXN",
-          "WDAY"
+          "SWKS",
+          "SNPS",
+          "PANW",
+          "CRM",
+          "ADI"
         ]
       },
       {
@@ -402,11 +402,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "LYB",
           "STLD",
-          "IP",
-          "PPG",
-          "BALL",
-          "NEM"
+          "ALB",
+          "MLM",
+          "IFF"
         ]
       },
       {
@@ -415,11 +415,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CCI",
-          "REG",
-          "KIM",
-          "WELL",
-          "O"
+          "EQIX",
+          "UDR",
+          "PSA",
+          "WY",
+          "SPG"
         ]
       },
       {
@@ -428,11 +428,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EVRG",
-          "PCG",
-          "AES",
-          "NI",
-          "PEG"
+          "ETR",
+          "PEG",
+          "XEL",
+          "EXC",
+          "AES"
         ]
       }
     ],
@@ -443,11 +443,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "CHTR",
           "GOOGL",
-          "VZ",
-          "ECHO",
           "NWS",
-          "LYV"
+          "SKYD",
+          "ECHO"
         ]
       },
       {
@@ -456,11 +456,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ULTA",
-          "AMZN",
-          "SBUX",
-          "GM",
-          "LOW"
+          "ORLY",
+          "NVR",
+          "RCL",
+          "YUM",
+          "EXPE"
         ]
       },
       {
@@ -469,11 +469,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "DLTR",
-          "ADM",
-          "CASY",
-          "TSN",
-          "DG"
+          "SYY",
+          "MNST",
+          "PEP",
+          "VYLR",
+          "STZ"
         ]
       },
       {
@@ -482,11 +482,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EQT",
           "WMB",
-          "TRGP",
-          "XOM",
-          "TPL"
+          "FANG",
+          "MPC",
+          "BKR",
+          "EQT"
         ]
       },
       {
@@ -495,11 +495,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "SYF",
-          "TFC",
-          "SPGI",
-          "BNY",
-          "HBAN"
+          "PYPL",
+          "GPN",
+          "HBAN",
+          "GS",
+          "V"
         ]
       },
       {
@@ -509,10 +509,10 @@
         "n_constituents": 0,
         "top_5": [
           "MCK",
-          "MRNA",
-          "PFE",
-          "LH",
-          "HSIC"
+          "CVS",
+          "CI",
+          "HUM",
+          "VRTX"
         ]
       },
       {
@@ -521,11 +521,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CMI",
-          "WAB",
-          "UAL",
-          "IEX",
-          "WM"
+          "ADP",
+          "WM",
+          "LUV",
+          "UPS",
+          "WAB"
         ]
       },
       {
@@ -534,11 +534,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "ORCL",
-          "FICO",
-          "TER",
-          "TXN",
-          "WDAY"
+          "SWKS",
+          "SNPS",
+          "PANW",
+          "CRM",
+          "ADI"
         ]
       },
       {
@@ -547,11 +547,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
+          "LYB",
           "STLD",
-          "IP",
-          "PPG",
-          "BALL",
-          "NEM"
+          "ALB",
+          "MLM",
+          "IFF"
         ]
       },
       {
@@ -560,11 +560,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "CCI",
-          "REG",
-          "KIM",
-          "WELL",
-          "O"
+          "EQIX",
+          "UDR",
+          "PSA",
+          "WY",
+          "SPG"
         ]
       },
       {
@@ -573,11 +573,11 @@
         "rs_trend_median": null,
         "n_constituents": 0,
         "top_5": [
-          "EVRG",
-          "PCG",
-          "AES",
-          "NI",
-          "PEG"
+          "ETR",
+          "PEG",
+          "XEL",
+          "EXC",
+          "AES"
         ]
       }
     ]
