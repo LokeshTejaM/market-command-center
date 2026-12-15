@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-12T04:02:01.426731Z",
-  "as_of_date": "2026-12-11",
+  "built_at": "2026-12-15T08:25:39.974881Z",
+  "as_of_date": "2026-12-14",
   "windows": [
     21,
     63,
@@ -12,9 +12,7 @@
   "universe": {
     "sp500_tickers": 503,
     "dropped_stocks": [],
-    "dropped_reference": [
-      "IWM"
-    ]
+    "dropped_reference": []
   },
   "sources": {
     "prices": "yfinance (Yahoo Finance)",
