@@ -5,57 +5,57 @@
       "ticker": "SPY",
       "name": "S&P 500",
       "category": "benchmark",
-      "price": null,
-      "day_change_pct": null
+      "price": 697.3218994140625,
+      "day_change_pct": 1.2710242962590712
     },
     {
       "ticker": "RSP",
       "name": "S&P 500 Equal Weight",
       "category": "benchmark",
-      "price": null,
-      "day_change_pct": null
+      "price": 209.2998046875,
+      "day_change_pct": 0.8965494717534384
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
       "category": "benchmark",
-      "price": null,
-      "day_change_pct": null
+      "price": 639.9500122070312,
+      "day_change_pct": 2.1419536626547497
     },
     {
       "ticker": "QQQE",
       "name": "Nasdaq 100 Equal Weight",
       "category": "benchmark",
-      "price": null,
-      "day_change_pct": null
+      "price": 110.57499694824219,
+      "day_change_pct": 1.8185989888312326
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
       "category": "benchmark",
-      "price": null,
-      "day_change_pct": null
+      "price": 259.0,
+      "day_change_pct": 0.9471070687972372
     },
     {
       "ticker": "DIA",
       "name": "Dow Jones",
       "category": "benchmark",
-      "price": null,
-      "day_change_pct": null
+      "price": 480.614990234375,
+      "day_change_pct": 0.6397086630788085
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
       "category": "volatility",
-      "price": 25.399999618530273,
-      "day_change_pct": 3.2100730946199807
+      "price": 23.389999389648438,
+      "day_change_pct": -7.913386846728388
     },
     {
       "ticker": "^VIX3M",
       "name": "VIX3M",
       "category": "volatility",
-      "price": 25.829999923706055,
-      "day_change_pct": 3.0726275904759515
+      "price": 24.3799991607666,
+      "day_change_pct": -5.61363053512316
     }
   ]
 }
