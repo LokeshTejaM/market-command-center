@@ -5,57 +5,57 @@
       "ticker": "SPY",
       "name": "S&P 500",
       "category": "benchmark",
-      "price": 697.3218994140625,
-      "day_change_pct": 1.2710242962590712
+      "price": 716.3400268554688,
+      "day_change_pct": 2.9002372668735843
     },
     {
       "ticker": "RSP",
       "name": "S&P 500 Equal Weight",
       "category": "benchmark",
-      "price": 209.2998046875,
-      "day_change_pct": 0.8965494717534384
+      "price": 212.22000122070312,
+      "day_change_pct": 1.5601045186124596
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
       "category": "benchmark",
-      "price": 639.9500122070312,
-      "day_change_pct": 2.1419536626547497
+      "price": 663.7999877929688,
+      "day_change_pct": 3.890816861766644
     },
     {
       "ticker": "QQQE",
       "name": "Nasdaq 100 Equal Weight",
       "category": "benchmark",
-      "price": 110.57499694824219,
-      "day_change_pct": 1.8185989888312326
+      "price": 113.93000030517578,
+      "day_change_pct": 3.188113872216447
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
       "category": "benchmark",
-      "price": 259.0,
-      "day_change_pct": 0.9471070687972372
+      "price": 264.05999755859375,
+      "day_change_pct": 2.135061820697959
     },
     {
       "ticker": "DIA",
       "name": "Dow Jones",
       "category": "benchmark",
-      "price": 480.614990234375,
-      "day_change_pct": 0.6397086630788085
+      "price": 489.1099853515625,
+      "day_change_pct": 2.0190628086815154
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
       "category": "volatility",
-      "price": 23.389999389648438,
-      "day_change_pct": -7.913386846728388
+      "price": 20.850000381469727,
+      "day_change_pct": -12.28439217526487
     },
     {
       "ticker": "^VIX3M",
       "name": "VIX3M",
       "category": "volatility",
-      "price": 24.3799991607666,
-      "day_change_pct": -5.61363053512316
+      "price": 22.5,
+      "day_change_pct": -8.200735251374303
     }
   ]
 }
