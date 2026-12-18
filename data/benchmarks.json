@@ -5,57 +5,57 @@
       "ticker": "SPY",
       "name": "S&P 500",
       "category": "benchmark",
-      "price": 716.3400268554688,
-      "day_change_pct": 2.9002372668735843
+      "price": 726.9600219726562,
+      "day_change_pct": 1.0874109582181601
     },
     {
       "ticker": "RSP",
       "name": "S&P 500 Equal Weight",
       "category": "benchmark",
-      "price": 212.22000122070312,
-      "day_change_pct": 1.5601045186124596
+      "price": 216.22999572753906,
+      "day_change_pct": 1.7217802499004398
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
       "category": "benchmark",
-      "price": 663.7999877929688,
-      "day_change_pct": 3.890816861766644
+      "price": 674.4600219726562,
+      "day_change_pct": 1.0593516787845703
     },
     {
       "ticker": "QQQE",
       "name": "Nasdaq 100 Equal Weight",
       "category": "benchmark",
-      "price": 113.93000030517578,
-      "day_change_pct": 3.188113872216447
+      "price": 115.77999877929688,
+      "day_change_pct": 1.445721164975744
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
       "category": "benchmark",
-      "price": 264.05999755859375,
-      "day_change_pct": 2.135061820697959
+      "price": 267.73199462890625,
+      "day_change_pct": 1.0614453641264676
     },
     {
       "ticker": "DIA",
       "name": "Dow Jones",
       "category": "benchmark",
-      "price": 489.1099853515625,
-      "day_change_pct": 2.0190628086815154
+      "price": 497.20001220703125,
+      "day_change_pct": 1.421781829855684
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
       "category": "volatility",
-      "price": 20.850000381469727,
-      "day_change_pct": -12.28439217526487
+      "price": 18.170000076293945,
+      "day_change_pct": -10.843960625509297
     },
     {
       "ticker": "^VIX3M",
       "name": "VIX3M",
       "category": "volatility",
-      "price": 22.5,
-      "day_change_pct": -8.200735251374303
+      "price": 20.93000030517578,
+      "day_change_pct": -4.906860120286883
     }
   ]
 }
