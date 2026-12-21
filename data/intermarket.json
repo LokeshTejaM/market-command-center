@@ -5,43 +5,43 @@
       "ticker": "TLT",
       "name": "20+ Year Treasury",
       "category": "bonds",
-      "price": 80.36499786376953,
-      "day_change_pct": -0.2668205043429239
+      "price": 79.98500061035156,
+      "day_change_pct": -0.44186674598046816
     },
     {
       "ticker": "HYG",
       "name": "High Yield Corp Bonds",
       "category": "bonds",
-      "price": 76.08499908447266,
-      "day_change_pct": -0.22948209658476548
+      "price": 76.13999938964844,
+      "day_change_pct": 0.1315077234575357
     },
     {
       "ticker": "LQD",
       "name": "Investment Grade Bonds",
       "category": "bonds",
-      "price": 103.27649688720703,
-      "day_change_pct": -0.16771393538267398
+      "price": 103.03500366210938,
+      "day_change_pct": -0.15987721997274829
     },
     {
       "ticker": "UUP",
       "name": "US Dollar Index",
       "category": "fx",
-      "price": 30.429899215698242,
-      "day_change_pct": 0.2963054141668531
+      "price": 29.68000030517578,
+      "day_change_pct": -2.6566069925315627
     },
     {
       "ticker": "GLD",
       "name": "Gold",
       "category": "commodity",
-      "price": 334.1199951171875,
-      "day_change_pct": -1.4947396113464628
+      "price": 331.04998779296875,
+      "day_change_pct": -0.8802666329440378
     },
     {
       "ticker": "USO",
       "name": "Crude Oil",
       "category": "commodity",
-      "price": 136.49000549316406,
-      "day_change_pct": 0.34553830755781334
+      "price": 137.72000122070312,
+      "day_change_pct": 0.8051574753549673
     }
   ]
 }
