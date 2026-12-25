@@ -5,57 +5,57 @@
       "ticker": "SPY",
       "name": "S&P 500",
       "category": "benchmark",
-      "price": 739.8400268554688,
-      "day_change_pct": 0.7352573928587569
+      "price": 740.22998046875,
+      "day_change_pct": 0.7883527596667994
     },
     {
       "ticker": "RSP",
       "name": "S&P 500 Equal Weight",
       "category": "benchmark",
-      "price": 217.98500061035156,
-      "day_change_pct": 0.890957638391976
+      "price": 217.85000610351562,
+      "day_change_pct": 0.8284775364011843
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
       "category": "benchmark",
-      "price": 681.3599853515625,
-      "day_change_pct": 0.6053768902369416
+      "price": 680.8400268554688,
+      "day_change_pct": 0.5286030532177133
     },
     {
       "ticker": "QQQE",
       "name": "Nasdaq 100 Equal Weight",
       "category": "benchmark",
-      "price": 116.08000183105469,
-      "day_change_pct": 0.7551451727242364
+      "price": 115.87000274658203,
+      "day_change_pct": 0.5728701218246313
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
       "category": "benchmark",
-      "price": 268.5450134277344,
-      "day_change_pct": 0.6653763493507325
+      "price": 268.07000732421875,
+      "day_change_pct": 0.48731805078727763
     },
     {
       "ticker": "DIA",
       "name": "Dow Jones",
       "category": "benchmark",
-      "price": 504.4599914550781,
-      "day_change_pct": 0.857703963087264
+      "price": 504.5299987792969,
+      "day_change_pct": 0.8717006686752127
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
       "category": "volatility",
-      "price": 14.930000305175781,
-      "day_change_pct": -4.783163172212657
+      "price": 14.819999694824219,
+      "day_change_pct": -5.484697663352001
     },
     {
       "ticker": "^VIX3M",
       "name": "VIX3M",
       "category": "volatility",
-      "price": 18.739999771118164,
-      "day_change_pct": -2.1920672214967296
+      "price": 18.709999084472656,
+      "day_change_pct": -2.3486470069060794
     }
   ]
 }

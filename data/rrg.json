@@ -22,24 +22,24 @@
         "ticker": "XLY",
         "sector": "Consumer Discretionary",
         "variant": "CW",
-        "rs_rank": 58,
-        "rs_trend": 6.0,
+        "rs_rank": 57,
+        "rs_trend": 5.0,
         "quadrant": "leading"
       },
       {
         "ticker": "RSPD",
         "sector": "Consumer Discretionary",
         "variant": "EW",
-        "rs_rank": 31,
-        "rs_trend": -34.0,
+        "rs_rank": 30,
+        "rs_trend": -35.0,
         "quadrant": "lagging"
       },
       {
         "ticker": "XLC",
         "sector": "Communication Services",
         "variant": "CW",
-        "rs_rank": 87,
-        "rs_trend": 36.0,
+        "rs_rank": 88,
+        "rs_trend": 37.0,
         "quadrant": "leading"
       },
       {
@@ -54,8 +54,8 @@
         "ticker": "XLF",
         "sector": "Financials",
         "variant": "CW",
-        "rs_rank": 47,
-        "rs_trend": -3.0,
+        "rs_rank": 48,
+        "rs_trend": -1.0,
         "quadrant": "lagging"
       },
       {
@@ -70,24 +70,24 @@
         "ticker": "XLP",
         "sector": "Consumer Staples",
         "variant": "CW",
-        "rs_rank": 33,
-        "rs_trend": -36.0,
+        "rs_rank": 34,
+        "rs_trend": -35.0,
         "quadrant": "lagging"
       },
       {
         "ticker": "RSPS",
         "sector": "Consumer Staples",
         "variant": "EW",
-        "rs_rank": 31,
-        "rs_trend": -37.0,
+        "rs_rank": 32,
+        "rs_trend": -36.0,
         "quadrant": "lagging"
       },
       {
         "ticker": "XLV",
         "sector": "Health Care",
         "variant": "CW",
-        "rs_rank": 44,
-        "rs_trend": -10.0,
+        "rs_rank": 45,
+        "rs_trend": -9.0,
         "quadrant": "lagging"
       },
       {
@@ -118,8 +118,8 @@
         "ticker": "XLE",
         "sector": "Energy",
         "variant": "CW",
-        "rs_rank": 62,
-        "rs_trend": 42.0,
+        "rs_rank": 63,
+        "rs_trend": 43.0,
         "quadrant": "leading"
       },
       {
@@ -142,8 +142,8 @@
         "ticker": "RSPU",
         "sector": "Utilities",
         "variant": "EW",
-        "rs_rank": 50,
-        "rs_trend": -3.0,
+        "rs_rank": 51,
+        "rs_trend": -2.0,
         "quadrant": "weakening"
       },
       {
@@ -166,17 +166,17 @@
         "ticker": "XLRE",
         "sector": "Real Estate",
         "variant": "CW",
-        "rs_rank": 67,
-        "rs_trend": 9.0,
+        "rs_rank": 68,
+        "rs_trend": 10.0,
         "quadrant": "leading"
       },
       {
         "ticker": "RSPR",
         "sector": "Real Estate",
         "variant": "EW",
-        "rs_rank": 58,
-        "rs_trend": 0.0,
-        "quadrant": "weakening"
+        "rs_rank": 60,
+        "rs_trend": 2.0,
+        "quadrant": "leading"
       }
     ],
     "63": [
@@ -208,24 +208,24 @@
         "ticker": "RSPD",
         "sector": "Consumer Discretionary",
         "variant": "EW",
-        "rs_rank": 51,
-        "rs_trend": -2.0,
+        "rs_rank": 50,
+        "rs_trend": -3.0,
         "quadrant": "weakening"
       },
       {
         "ticker": "XLC",
         "sector": "Communication Services",
         "variant": "CW",
-        "rs_rank": 50,
-        "rs_trend": 15.0,
+        "rs_rank": 51,
+        "rs_trend": 16.0,
         "quadrant": "leading"
       },
       {
         "ticker": "RSPC",
         "sector": "Communication Services",
         "variant": "EW",
-        "rs_rank": 76,
-        "rs_trend": 36.0,
+        "rs_rank": 75,
+        "rs_trend": 35.0,
         "quadrant": "leading"
       },
       {
@@ -248,8 +248,8 @@
         "ticker": "XLP",
         "sector": "Consumer Staples",
         "variant": "CW",
-        "rs_rank": 59,
-        "rs_trend": -15.0,
+        "rs_rank": 60,
+        "rs_trend": -14.0,
         "quadrant": "weakening"
       },
       {
@@ -264,8 +264,8 @@
         "ticker": "XLV",
         "sector": "Health Care",
         "variant": "CW",
-        "rs_rank": 50,
-        "rs_trend": -22.0,
+        "rs_rank": 51,
+        "rs_trend": -21.0,
         "quadrant": "weakening"
       },
       {
@@ -288,16 +288,16 @@
         "ticker": "RSPN",
         "sector": "Industrials",
         "variant": "EW",
-        "rs_rank": 47,
-        "rs_trend": 3.0,
+        "rs_rank": 46,
+        "rs_trend": 2.0,
         "quadrant": "improving"
       },
       {
         "ticker": "XLE",
         "sector": "Energy",
         "variant": "CW",
-        "rs_rank": 36,
-        "rs_trend": -9.0,
+        "rs_rank": 37,
+        "rs_trend": -8.0,
         "quadrant": "lagging"
       },
       {
@@ -312,16 +312,16 @@
         "ticker": "XLU",
         "sector": "Utilities",
         "variant": "CW",
-        "rs_rank": 67,
-        "rs_trend": 9.0,
+        "rs_rank": 68,
+        "rs_trend": 10.0,
         "quadrant": "leading"
       },
       {
         "ticker": "RSPU",
         "sector": "Utilities",
         "variant": "EW",
-        "rs_rank": 67,
-        "rs_trend": 8.0,
+        "rs_rank": 68,
+        "rs_trend": 9.0,
         "quadrant": "leading"
       },
       {
@@ -336,8 +336,8 @@
         "ticker": "RSPM",
         "sector": "Materials",
         "variant": "EW",
-        "rs_rank": 36,
-        "rs_trend": -6.0,
+        "rs_rank": 35,
+        "rs_trend": -7.0,
         "quadrant": "lagging"
       },
       {
@@ -345,15 +345,15 @@
         "sector": "Real Estate",
         "variant": "CW",
         "rs_rank": 63,
-        "rs_trend": 12.0,
+        "rs_trend": 13.0,
         "quadrant": "leading"
       },
       {
         "ticker": "RSPR",
         "sector": "Real Estate",
         "variant": "EW",
-        "rs_rank": 58,
-        "rs_trend": 8.0,
+        "rs_rank": 59,
+        "rs_trend": 9.0,
         "quadrant": "leading"
       }
     ],
@@ -362,8 +362,8 @@
         "ticker": "XLK",
         "sector": "Information Technology",
         "variant": "CW",
-        "rs_rank": 22,
-        "rs_trend": 6.0,
+        "rs_rank": 23,
+        "rs_trend": 7.0,
         "quadrant": "improving"
       },
       {
@@ -394,8 +394,8 @@
         "ticker": "XLC",
         "sector": "Communication Services",
         "variant": "CW",
-        "rs_rank": 66,
-        "rs_trend": 41.0,
+        "rs_rank": 67,
+        "rs_trend": 42.0,
         "quadrant": "leading"
       },
       {
@@ -418,16 +418,16 @@
         "ticker": "RSPF",
         "sector": "Financials",
         "variant": "EW",
-        "rs_rank": 53,
-        "rs_trend": -8.0,
+        "rs_rank": 54,
+        "rs_trend": -7.0,
         "quadrant": "weakening"
       },
       {
         "ticker": "XLP",
         "sector": "Consumer Staples",
         "variant": "CW",
-        "rs_rank": 62,
-        "rs_trend": -3.0,
+        "rs_rank": 63,
+        "rs_trend": -2.0,
         "quadrant": "weakening"
       },
       {
@@ -450,8 +450,8 @@
         "ticker": "RSPH",
         "sector": "Health Care",
         "variant": "EW",
-        "rs_rank": 79,
-        "rs_trend": -8.0,
+        "rs_rank": 80,
+        "rs_trend": -7.0,
         "quadrant": "weakening"
       },
       {
@@ -482,8 +482,8 @@
         "ticker": "RSPG",
         "sector": "Energy",
         "variant": "EW",
-        "rs_rank": 66,
-        "rs_trend": 18.0,
+        "rs_rank": 67,
+        "rs_trend": 19.0,
         "quadrant": "leading"
       },
       {
@@ -498,8 +498,8 @@
         "ticker": "RSPU",
         "sector": "Utilities",
         "variant": "EW",
-        "rs_rank": 36,
-        "rs_trend": -2.0,
+        "rs_rank": 37,
+        "rs_trend": -1.0,
         "quadrant": "lagging"
       },
       {
@@ -530,8 +530,8 @@
         "ticker": "RSPR",
         "sector": "Real Estate",
         "variant": "EW",
-        "rs_rank": 45,
-        "rs_trend": 5.0,
+        "rs_rank": 46,
+        "rs_trend": 6.0,
         "quadrant": "improving"
       }
     ],
@@ -549,7 +549,7 @@
         "sector": "Information Technology",
         "variant": "EW",
         "rs_rank": 80,
-        "rs_trend": 9.0,
+        "rs_trend": 8.0,
         "quadrant": "leading"
       },
       {
@@ -564,16 +564,16 @@
         "ticker": "RSPD",
         "sector": "Consumer Discretionary",
         "variant": "EW",
-        "rs_rank": 28,
-        "rs_trend": -5.0,
+        "rs_rank": 27,
+        "rs_trend": -6.0,
         "quadrant": "lagging"
       },
       {
         "ticker": "XLC",
         "sector": "Communication Services",
         "variant": "CW",
-        "rs_rank": 35,
-        "rs_trend": 15.0,
+        "rs_rank": 36,
+        "rs_trend": 16.0,
         "quadrant": "improving"
       },
       {
@@ -604,8 +604,8 @@
         "ticker": "XLP",
         "sector": "Consumer Staples",
         "variant": "CW",
-        "rs_rank": 63,
-        "rs_trend": 0.0,
+        "rs_rank": 62,
+        "rs_trend": -1.0,
         "quadrant": "weakening"
       },
       {
@@ -620,8 +620,8 @@
         "ticker": "XLV",
         "sector": "Health Care",
         "variant": "CW",
-        "rs_rank": 64,
-        "rs_trend": 5.0,
+        "rs_rank": 65,
+        "rs_trend": 6.0,
         "quadrant": "leading"
       },
       {
@@ -636,8 +636,8 @@
         "ticker": "XLI",
         "sector": "Industrials",
         "variant": "CW",
-        "rs_rank": 47,
-        "rs_trend": 5.0,
+        "rs_rank": 48,
+        "rs_trend": 6.0,
         "quadrant": "improving"
       },
       {
@@ -652,7 +652,7 @@
         "ticker": "XLE",
         "sector": "Energy",
         "variant": "CW",
-        "rs_rank": 87,
+        "rs_rank": 88,
         "rs_trend": 0.0,
         "quadrant": "weakening"
       },
@@ -700,17 +700,17 @@
         "ticker": "XLRE",
         "sector": "Real Estate",
         "variant": "CW",
-        "rs_rank": 58,
-        "rs_trend": 14.0,
+        "rs_rank": 59,
+        "rs_trend": 15.0,
         "quadrant": "leading"
       },
       {
         "ticker": "RSPR",
         "sector": "Real Estate",
         "variant": "EW",
-        "rs_rank": 49,
-        "rs_trend": 6.0,
-        "quadrant": "improving"
+        "rs_rank": 50,
+        "rs_trend": 7.0,
+        "quadrant": "leading"
       }
     ]
   }

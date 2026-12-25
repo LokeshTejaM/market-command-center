@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-24T17:37:10.256602Z",
+  "built_at": "2026-12-25T17:33:17.741716Z",
   "as_of_date": "2026-12-24",
   "windows": [
     21,
@@ -10,8 +10,10 @@
   ],
   "trend_lookback_days": 21,
   "universe": {
-    "sp500_tickers": 503,
-    "dropped_stocks": [],
+    "sp500_tickers": 502,
+    "dropped_stocks": [
+      "MPC"
+    ],
     "dropped_reference": []
   },
   "sources": {
