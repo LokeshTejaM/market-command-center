@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-25T17:33:17.741716Z",
-  "as_of_date": "2026-12-24",
+  "built_at": "2026-12-28T21:25:49.536825Z",
+  "as_of_date": "2026-12-28",
   "windows": [
     21,
     63,
@@ -12,7 +12,7 @@
   "universe": {
     "sp500_tickers": 502,
     "dropped_stocks": [
-      "MPC"
+      "NOC"
     ],
     "dropped_reference": []
   },
