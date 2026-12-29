@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-28T21:25:49.536825Z",
-  "as_of_date": "2026-12-28",
+  "built_at": "2026-12-29T18:41:04.555026Z",
+  "as_of_date": "2026-12-29",
   "windows": [
     21,
     63,
@@ -10,10 +10,8 @@
   ],
   "trend_lookback_days": 21,
   "universe": {
-    "sp500_tickers": 502,
-    "dropped_stocks": [
-      "NOC"
-    ],
+    "sp500_tickers": 503,
+    "dropped_stocks": [],
     "dropped_reference": []
   },
   "sources": {
