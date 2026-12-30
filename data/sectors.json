@@ -4,153 +4,179 @@
     "21": [
       {
         "sector": "Communication Services",
-        "rs_rank_median": 83.5,
-        "rs_trend_median": 28.0,
+        "rs_rank_median": 85.0,
+        "rs_trend_median": 8.5,
         "n_constituents": 22,
         "top_5": [
           "SKYD",
           "APP",
           "CHTR",
-          "RDDT",
-          "META"
+          "TKO",
+          "RDDT"
         ]
       },
       {
         "sector": "Information Technology",
-        "rs_rank_median": 73.0,
-        "rs_trend_median": 51.5,
+        "rs_rank_median": 67.0,
+        "rs_trend_median": 21.5,
         "n_constituents": 76,
         "top_5": [
-          "FTNT",
           "FFIV",
           "CSCO",
-          "PANW",
-          "ANET"
+          "FTNT",
+          "P",
+          "AKAM"
         ]
       },
       {
         "sector": "Energy",
-        "rs_rank_median": 68.0,
-        "rs_trend_median": 47.0,
+        "rs_rank_median": 62.5,
+        "rs_trend_median": 48.0,
         "n_constituents": 22,
         "top_5": [
           "VLO",
-          "TRGP",
           "WMB",
+          "TRGP",
           "OKE",
-          "PSX"
+          "KMI"
         ]
       },
       {
         "sector": "Industrials",
         "rs_rank_median": 59.0,
-        "rs_trend_median": 0.0,
+        "rs_trend_median": -4.0,
         "n_constituents": 83,
         "top_5": [
-          "BE",
-          "PWR",
           "AXON",
+          "PWR",
           "HWM",
-          "GEV"
+          "TDG",
+          "LDOS"
         ]
       },
       {
         "sector": "Health Care",
-        "rs_rank_median": 57.0,
-        "rs_trend_median": -2.5,
+        "rs_rank_median": 59.0,
+        "rs_trend_median": 5.5,
         "n_constituents": 60,
         "top_5": [
           "BIIB",
           "ILMN",
           "IQV",
-          "HUM",
-          "MRNA"
+          "REGN",
+          "HUM"
         ]
       },
       {
         "sector": "Real Estate",
-        "rs_rank_median": 55.0,
-        "rs_trend_median": -6.0,
+        "rs_rank_median": 58.0,
+        "rs_trend_median": 1.0,
         "n_constituents": 29,
         "top_5": [
           "IRM",
-          "AMT",
-          "CCI",
           "EQIX",
-          "SBAC"
+          "AMT",
+          "WELL",
+          "CCI"
         ]
       },
       {
         "sector": "Utilities",
-        "rs_rank_median": 45.5,
-        "rs_trend_median": -16.0,
+        "rs_rank_median": 46.5,
+        "rs_trend_median": -11.0,
         "n_constituents": 30,
         "top_5": [
           "CEG",
           "VST",
           "NRG",
-          "PCG",
-          "EIX"
+          "EIX",
+          "PCG"
         ]
       },
       {
         "sector": "Consumer Staples",
-        "rs_rank_median": 32.0,
-        "rs_trend_median": -28.0,
+        "rs_rank_median": 40.0,
+        "rs_trend_median": -19.0,
         "n_constituents": 33,
         "top_5": [
           "CASY",
           "MNST",
-          "SJM",
           "DG",
+          "MO",
           "TSN"
         ]
       },
       {
         "sector": "Consumer Discretionary",
-        "rs_rank_median": 32.0,
-        "rs_trend_median": -22.0,
+        "rs_rank_median": 36.0,
+        "rs_trend_median": -22.5,
         "n_constituents": 48,
         "top_5": [
           "CVNA",
-          "AMZN",
           "DPZ",
           "GM",
-          "CCL"
+          "CCL",
+          "AMZN"
         ]
       },
       {
         "sector": "Financials",
-        "rs_rank_median": 26.0,
-        "rs_trend_median": -28.0,
+        "rs_rank_median": 25.0,
+        "rs_trend_median": -25.0,
         "n_constituents": 77,
         "top_5": [
           "CBOE",
-          "HOOD",
           "NDAQ",
-          "IBKR",
-          "CME"
+          "V",
+          "BRK-B",
+          "CPAY"
         ]
       },
       {
         "sector": "Materials",
-        "rs_rank_median": 22.0,
-        "rs_trend_median": -23.0,
+        "rs_rank_median": 19.0,
+        "rs_trend_median": -12.0,
         "n_constituents": 23,
         "top_5": [
           "NUE",
           "MLM",
           "STLD",
-          "FCX",
-          "NEM"
+          "NEM",
+          "FCX"
         ]
       }
     ],
     "63": [
       {
+        "sector": "Consumer Staples",
+        "rs_rank_median": 66.0,
+        "rs_trend_median": 1.0,
+        "n_constituents": 33,
+        "top_5": [
+          "CLX",
+          "DLTR",
+          "TSN",
+          "CASY",
+          "PG"
+        ]
+      },
+      {
+        "sector": "Health Care",
+        "rs_rank_median": 63.5,
+        "rs_trend_median": 0.0,
+        "n_constituents": 60,
+        "top_5": [
+          "MRNA",
+          "IDXX",
+          "REGN",
+          "BIIB",
+          "LH"
+        ]
+      },
+      {
         "sector": "Utilities",
-        "rs_rank_median": 63.0,
-        "rs_trend_median": 2.5,
+        "rs_rank_median": 61.0,
+        "rs_trend_median": -0.5,
         "n_constituents": 30,
         "top_5": [
           "EIX",
@@ -161,117 +187,91 @@
         ]
       },
       {
-        "sector": "Consumer Staples",
-        "rs_rank_median": 61.5,
-        "rs_trend_median": -4.0,
-        "n_constituents": 32,
-        "top_5": [
-          "DLTR",
-          "CLX",
-          "TSN",
-          "CASY",
-          "PG"
-        ]
-      },
-      {
         "sector": "Communication Services",
-        "rs_rank_median": 57.0,
-        "rs_trend_median": 11.0,
+        "rs_rank_median": 58.5,
+        "rs_trend_median": 12.5,
         "n_constituents": 22,
         "top_5": [
-          "APP",
           "CHTR",
+          "APP",
           "DIS",
           "CMCSA",
-          "OMC"
-        ]
-      },
-      {
-        "sector": "Industrials",
-        "rs_rank_median": 56.0,
-        "rs_trend_median": -1.0,
-        "n_constituents": 83,
-        "top_5": [
-          "ROL",
-          "VRSK",
-          "EFX",
-          "UPS",
-          "ADP"
-        ]
-      },
-      {
-        "sector": "Health Care",
-        "rs_rank_median": 55.0,
-        "rs_trend_median": -5.0,
-        "n_constituents": 60,
-        "top_5": [
-          "REGN",
-          "IDXX",
-          "BIIB",
-          "MCK",
-          "MRNA"
+          "TKO"
         ]
       },
       {
         "sector": "Consumer Discretionary",
-        "rs_rank_median": 54.5,
+        "rs_rank_median": 57.0,
         "rs_trend_median": -5.5,
         "n_constituents": 48,
         "top_5": [
           "SN",
-          "DRI",
           "DPZ",
-          "CVNA",
-          "MCD"
+          "DRI",
+          "MCD",
+          "CVNA"
         ]
       },
       {
         "sector": "Real Estate",
-        "rs_rank_median": 53.0,
-        "rs_trend_median": 15.0,
+        "rs_rank_median": 54.0,
+        "rs_trend_median": 10.0,
         "n_constituents": 29,
         "top_5": [
           "CCI",
           "AMT",
           "EXR",
           "SBAC",
-          "PSA"
+          "WELL"
+        ]
+      },
+      {
+        "sector": "Industrials",
+        "rs_rank_median": 54.0,
+        "rs_trend_median": -5.0,
+        "n_constituents": 83,
+        "top_5": [
+          "ROL",
+          "VRSK",
+          "LMT",
+          "VLTO",
+          "CPRT"
         ]
       },
       {
         "sector": "Materials",
-        "rs_rank_median": 39.0,
-        "rs_trend_median": -11.0,
+        "rs_rank_median": 38.0,
+        "rs_trend_median": -7.0,
         "n_constituents": 23,
         "top_5": [
           "NUE",
           "MLM",
-          "BALL",
           "VMC",
-          "PPG"
+          "BALL",
+          "ECL"
         ]
       },
       {
         "sector": "Financials",
-        "rs_rank_median": 38.0,
-        "rs_trend_median": -2.0,
+        "rs_rank_median": 37.0,
+        "rs_trend_median": 0.0,
         "n_constituents": 77,
         "top_5": [
           "CBOE",
-          "RKT",
-          "AJG",
+          "NDAQ",
           "MRSH",
-          "NDAQ"
+          "V",
+          "AJG"
         ]
       },
       {
         "sector": "Energy",
-        "rs_rank_median": 35.0,
-        "rs_trend_median": 8.5,
+        "rs_rank_median": 33.5,
+        "rs_trend_median": 4.0,
         "n_constituents": 22,
         "top_5": [
-          "TRGP",
           "LNG",
+          "TRGP",
           "KMI",
           "OKE",
           "COP"
@@ -279,36 +279,36 @@
       },
       {
         "sector": "Information Technology",
-        "rs_rank_median": 19.5,
-        "rs_trend_median": -1.5,
+        "rs_rank_median": 18.5,
+        "rs_trend_median": -2.0,
         "n_constituents": 76,
         "top_5": [
           "GEN",
-          "PTC",
           "CDW",
-          "IBM",
-          "ROP"
+          "PTC",
+          "PANW",
+          "MSI"
         ]
       }
     ],
     "126": [
       {
         "sector": "Health Care",
-        "rs_rank_median": 75.5,
-        "rs_trend_median": -6.0,
+        "rs_rank_median": 76.0,
+        "rs_trend_median": -4.5,
         "n_constituents": 60,
         "top_5": [
           "MRNA",
           "REGN",
           "CRL",
-          "VEEV",
-          "BIIB"
+          "BIIB",
+          "VEEV"
         ]
       },
       {
         "sector": "Energy",
-        "rs_rank_median": 68.5,
-        "rs_trend_median": 21.5,
+        "rs_rank_median": 70.5,
+        "rs_trend_median": 22.5,
         "n_constituents": 22,
         "top_5": [
           "PSX",
@@ -320,127 +320,127 @@
       },
       {
         "sector": "Consumer Staples",
-        "rs_rank_median": 60.0,
-        "rs_trend_median": -5.0,
+        "rs_rank_median": 61.0,
+        "rs_trend_median": -3.5,
         "n_constituents": 32,
         "top_5": [
           "TGT",
-          "EL",
           "DG",
           "DLTR",
-          "KR"
+          "EL",
+          "PG"
         ]
       },
       {
         "sector": "Communication Services",
-        "rs_rank_median": 54.5,
-        "rs_trend_median": 20.0,
+        "rs_rank_median": 57.5,
+        "rs_trend_median": 16.5,
         "n_constituents": 22,
         "top_5": [
           "DIS",
-          "CHTR",
-          "FOXA",
           "FOX",
+          "FOXA",
+          "CHTR",
           "VZ"
         ]
       },
       {
         "sector": "Industrials",
-        "rs_rank_median": 52.0,
-        "rs_trend_median": -1.0,
+        "rs_rank_median": 49.0,
+        "rs_trend_median": -1.5,
         "n_constituents": 83,
         "top_5": [
           "BR",
           "ADP",
-          "ALLE",
           "LDOS",
+          "ALLE",
           "CTAS"
         ]
       },
       {
-        "sector": "Information Technology",
-        "rs_rank_median": 49.0,
-        "rs_trend_median": 10.5,
-        "n_constituents": 76,
-        "top_5": [
-          "OKTA",
-          "P",
-          "PLTR",
-          "PTC",
-          "ACN"
-        ]
-      },
-      {
         "sector": "Real Estate",
-        "rs_rank_median": 47.0,
-        "rs_trend_median": -4.0,
+        "rs_rank_median": 46.0,
+        "rs_trend_median": 1.0,
         "n_constituents": 29,
         "top_5": [
-          "CCI",
           "AMT",
+          "CCI",
           "WELL",
           "EXR",
-          "EQIX"
+          "CSGP"
         ]
       },
       {
-        "sector": "Financials",
-        "rs_rank_median": 45.0,
-        "rs_trend_median": -16.0,
-        "n_constituents": 77,
+        "sector": "Information Technology",
+        "rs_rank_median": 42.5,
+        "rs_trend_median": 8.5,
+        "n_constituents": 76,
         "top_5": [
-          "CBOE",
-          "CME",
-          "ICE",
-          "NDAQ",
-          "CPAY"
-        ]
-      },
-      {
-        "sector": "Consumer Discretionary",
-        "rs_rank_median": 40.5,
-        "rs_trend_median": -4.5,
-        "n_constituents": 48,
-        "top_5": [
-          "SN",
-          "HAS",
-          "ULTA",
-          "DPZ",
-          "BBY"
+          "P",
+          "ACN",
+          "OKTA",
+          "PTC",
+          "PLTR"
         ]
       },
       {
         "sector": "Materials",
-        "rs_rank_median": 38.0,
-        "rs_trend_median": -11.0,
+        "rs_rank_median": 42.0,
+        "rs_trend_median": -9.0,
         "n_constituents": 23,
         "top_5": [
           "NUE",
-          "NEM",
           "ECL",
+          "NEM",
           "AVY",
           "BALL"
         ]
       },
       {
         "sector": "Utilities",
-        "rs_rank_median": 36.0,
-        "rs_trend_median": -7.0,
+        "rs_rank_median": 40.0,
+        "rs_trend_median": -1.5,
         "n_constituents": 30,
         "top_5": [
-          "CEG",
           "AWK",
+          "CEG",
           "ED",
           "DUK",
           "WEC"
+        ]
+      },
+      {
+        "sector": "Financials",
+        "rs_rank_median": 39.0,
+        "rs_trend_median": -19.0,
+        "n_constituents": 77,
+        "top_5": [
+          "CBOE",
+          "CME",
+          "NDAQ",
+          "ICE",
+          "CPAY"
+        ]
+      },
+      {
+        "sector": "Consumer Discretionary",
+        "rs_rank_median": 38.5,
+        "rs_trend_median": -0.5,
+        "n_constituents": 48,
+        "top_5": [
+          "SN",
+          "HAS",
+          "ULTA",
+          "DPZ",
+          "DRI"
         ]
       }
     ],
     "252": [
       {
         "sector": "Energy",
-        "rs_rank_median": 80.0,
-        "rs_trend_median": 2.5,
+        "rs_rank_median": 78.5,
+        "rs_trend_median": 1.0,
         "n_constituents": 22,
         "top_5": [
           "VLO",
@@ -452,34 +452,47 @@
       },
       {
         "sector": "Information Technology",
-        "rs_rank_median": 73.0,
-        "rs_trend_median": 0.0,
+        "rs_rank_median": 72.5,
+        "rs_trend_median": 1.0,
         "n_constituents": 76,
         "top_5": [
-          "SNDK",
-          "DELL",
-          "FTNT",
+          "OKTA",
           "PANW",
-          "OKTA"
+          "CRWD",
+          "FTNT",
+          "SNDK"
         ]
       },
       {
         "sector": "Health Care",
-        "rs_rank_median": 68.0,
-        "rs_trend_median": 1.0,
+        "rs_rank_median": 69.5,
+        "rs_trend_median": 0.0,
         "n_constituents": 60,
         "top_5": [
           "MRNA",
           "ROIV",
-          "HUM",
           "CRL",
-          "ILMN"
+          "ILMN",
+          "BIIB"
+        ]
+      },
+      {
+        "sector": "Real Estate",
+        "rs_rank_median": 54.0,
+        "rs_trend_median": 6.0,
+        "n_constituents": 29,
+        "top_5": [
+          "IRM",
+          "EQIX",
+          "WELL",
+          "HST",
+          "DOC"
         ]
       },
       {
         "sector": "Materials",
-        "rs_rank_median": 58.0,
-        "rs_trend_median": -5.0,
+        "rs_rank_median": 52.0,
+        "rs_trend_median": -6.0,
         "n_constituents": 23,
         "top_5": [
           "NUE",
@@ -490,74 +503,61 @@
         ]
       },
       {
+        "sector": "Consumer Staples",
+        "rs_rank_median": 51.5,
+        "rs_trend_median": 2.5,
+        "n_constituents": 32,
+        "top_5": [
+          "TGT",
+          "MO",
+          "KO",
+          "CASY",
+          "SJM"
+        ]
+      },
+      {
         "sector": "Industrials",
-        "rs_rank_median": 54.0,
-        "rs_trend_median": 2.0,
+        "rs_rank_median": 51.0,
+        "rs_trend_median": 0.0,
         "n_constituents": 81,
         "top_5": [
           "BE",
           "GNRC",
           "PWR",
-          "SWK",
-          "GWW"
-        ]
-      },
-      {
-        "sector": "Consumer Staples",
-        "rs_rank_median": 52.5,
-        "rs_trend_median": 1.0,
-        "n_constituents": 32,
-        "top_5": [
-          "TGT",
-          "MO",
-          "CASY",
-          "SJM",
-          "KO"
-        ]
-      },
-      {
-        "sector": "Real Estate",
-        "rs_rank_median": 50.0,
-        "rs_trend_median": 4.0,
-        "n_constituents": 29,
-        "top_5": [
-          "HST",
-          "WELL",
-          "EQIX",
-          "IRM",
-          "DOC"
+          "GWW",
+          "CSX"
         ]
       },
       {
         "sector": "Utilities",
-        "rs_rank_median": 46.0,
-        "rs_trend_median": 5.0,
+        "rs_rank_median": 45.0,
+        "rs_trend_median": 4.0,
         "n_constituents": 30,
         "top_5": [
           "ED",
-          "EVRG",
           "AWK",
-          "D",
-          "ETR"
+          "EVRG",
+          "PNW",
+          "D"
         ]
       },
       {
         "sector": "Communication Services",
-        "rs_rank_median": 35.5,
+        "rs_rank_median": 37.0,
         "rs_trend_median": 4.0,
         "n_constituents": 22,
         "top_5": [
-          "LYV",
           "VZ",
+          "LYV",
           "DIS",
           "OMC",
-          "META"
+          "TKO"
         ]
       },
       {
         "sector": "Financials",
-        "rs_rank_median": 34.0,
-        "rs_trend_median": -7.0,
+        "rs_rank_median": 35.0,
+        "rs_trend_median": -5.0,
         "n_constituents": 77,
         "top_5": [
           "CPAY",
@@ -569,15 +569,15 @@
       },
       {
         "sector": "Consumer Discretionary",
-        "rs_rank_median": 30.5,
-        "rs_trend_median": -2.5,
+        "rs_rank_median": 30.0,
+        "rs_trend_median": -3.5,
         "n_constituents": 48,
         "top_5": [
           "SN",
-          "BBY",
           "GRMN",
-          "DRI",
-          "HAS"
+          "BBY",
+          "ABNB",
+          "DRI"
         ]
       }
     ]

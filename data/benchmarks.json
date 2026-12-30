@@ -5,57 +5,57 @@
       "ticker": "SPY",
       "name": "S&P 500",
       "category": "benchmark",
-      "price": 734.905029296875,
-      "day_change_pct": -0.49757476616398844
+      "price": 729.6099853515625,
+      "day_change_pct": -0.9045640869538074
     },
     {
       "ticker": "RSP",
       "name": "S&P 500 Equal Weight",
       "category": "benchmark",
-      "price": 216.82090759277344,
-      "day_change_pct": -0.41295867301519573
+      "price": 215.3800048828125,
+      "day_change_pct": -0.9200478218216013
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
       "category": "benchmark",
-      "price": 674.5700073242188,
-      "day_change_pct": -0.6041191874078033
+      "price": 669.6300048828125,
+      "day_change_pct": -0.7543819719769473
     },
     {
       "ticker": "QQQE",
       "name": "Nasdaq 100 Equal Weight",
       "category": "benchmark",
-      "price": 114.76000213623047,
-      "day_change_pct": -0.7609799879476187
+      "price": 114.11499786376953,
+      "day_change_pct": -0.7177697582330334
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
       "category": "benchmark",
-      "price": 265.8999938964844,
-      "day_change_pct": -0.4902502153681598
+      "price": 262.45001220703125,
+      "day_change_pct": -1.5492439692635362
     },
     {
       "ticker": "DIA",
       "name": "Dow Jones",
       "category": "benchmark",
-      "price": 502.9599914550781,
-      "day_change_pct": -0.22218599171204279
+      "price": 498.79998779296875,
+      "day_change_pct": -0.9924573483822141
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
       "category": "volatility",
-      "price": 15.84000015258789,
-      "day_change_pct": 2.6571603324893056
+      "price": 16.81999969482422,
+      "day_change_pct": 8.167199283033177
     },
     {
       "ticker": "^VIX3M",
       "name": "VIX3M",
       "category": "volatility",
-      "price": 18.56999969482422,
-      "day_change_pct": 1.7534229853381822
+      "price": 19.1200008392334,
+      "day_change_pct": 3.6314365777142754
     }
   ]
 }
